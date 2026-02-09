@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Chocolate Day | The Silk Premiere</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Montserrat:wght@300;600&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="silk-stage">
+        <div class="glow-bg"></div>
+
+        <div class="chocolate-box" id="box">
+            
+            <div class="layer sleeve" id="sleeve">
+                <div class="sleeve-shine"></div>
+                <div class="branding">
+                    <h1 class="cadbury">Cadbury</h1>
+                    <h2 class="silk">Silk</h2>
+                    <div class="divider-gold"></div>
+                    <button class="action-btn" onclick="openSleeve()">
+                        <span>UNWRAP YOUR SURPRISE</span>
+                        <i class="fa-solid fa-chevron-up"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="layer foil" id="foil">
+                <div class="foil-texture"></div>
+                <div class="tear-prompt">
+                    <div class="pulse-circle"></div>
+                    <p>REVEALING...</p>
+                </div>
+            </div>
+
+            <div class="layer content" id="content">
+                <div class="content-scroll">
+                    <div class="media-frame">
+                        <img src="new.jpeg" alt="Best Friend" class="friend-img">
+                        <div class="shine-effect"></div>
+                    </div>
+
+                    <div class="message-area">
+                        <h3 class="gold-title">To My Sweetest Friend,</h3>
+                        <div class="silk-line"></div>
+                        <p class="para">In a world full of regular moments, your friendship is the <b>Silk</b> experience—smooth, premium, and absolutely irreplaceable.</p>
+                        
+                        <div class="quote-box heartbeat">
+                            <p>"Life is short; make it sweet with a bit of chocolate and a lot of you."</p>
+                        </div>
+
+                        <div class="final-wish">
+                            <p>Happy Chocolate Day!</p>
+                            <span class="seal">PREMIUM QUALITY BOND</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
